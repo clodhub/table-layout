@@ -1,0 +1,39 @@
+{
+  "id": "com.clodhub.table-layout",
+  "name": "Table layout",
+  "kind": "component",
+  "status": "example",
+  "package": "pkg:clod/com.clodhub/table-layout",
+  "version": "0.13.0",
+  "ports": [
+    {
+      "id": "theme",
+      "name": "Theme",
+      "direction": "input",
+      "kind": "interface",
+      "type": "com.clodhub/theme",
+      "version": "2.0.0",
+      "required": true,
+      "cardinality": "one"
+    },
+    {
+      "id": "controls",
+      "name": "Controls",
+      "direction": "input",
+      "kind": "interface",
+      "type": "com.clodhub/controls",
+      "version": "2.0.0",
+      "required": true,
+      "cardinality": "one"
+    },
+    {
+      "id": "table-layout",
+      "name": "Table layout",
+      "direction": "output",
+      "kind": "interface",
+      "type": "com.clodhub/table-layout",
+      "version": "2.0.0"
+    }
+  ],
+  "settings": []
+}
